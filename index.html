@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Regalos bajo el árbol</title>
+<meta name="robots" content="noindex, nofollow, noimageindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,600&family=Nunito:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="entrada">
+  <div class="papel"></div><canvas id="rasgon" aria-hidden="true"></canvas>
+  <div class="cinta h"></div><div class="cinta v"></div>
+  <div id="trozos" aria-hidden="true"></div>
+  <div class="centro"><div class="bulto">
+  <svg class="mono" viewBox="0 0 190 110" aria-hidden="true"><path d="M88 62L52 108l22-6 10 8 14-44zM102 62l36 46-22-6-10 8-14-44z" fill="#d59a35"/><path d="M95 56C60 6 14-2 8 24c-6 28 44 50 87 32z" fill="#f3c566"/><path d="M95 56C130 6 176-2 182 24c6 28-44 50-87 32z" fill="#e6ac42"/><path d="M95 56C70 30 38 18 30 32c-6 14 30 28 65 24zM95 56c25-26 57-38 65-24 6 14-30 28-65 24z" fill="#a86d1c"/><rect x="78" y="40" width="34" height="32" rx="11" fill="#f7d07a"/><path d="M97 40h4a11 11 0 0 1 11 11v10a11 11 0 0 1-11 11h-4z" fill="#d59a35"/></svg>
+  <form class="tag" id="form" autocomplete="off">
+    <h1>Hay regalos para ti</h1>
+    <p id="intro">Escribe tu palabra secreta y mira qué hay adentro.</p>
+    <div id="reloj" role="timer" hidden></div>
+    <label for="clave">Palabra secreta</label>
+    <input id="clave" name="clave" type="text" autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="off">
+    <button class="btn">Entrar</button>
+    <p id="error" role="alert"></p>
+  </form>
+  </div></div>
+</main>
+
+<main id="pagina" hidden>
+  <canvas id="lienzo" role="img" aria-label="Árbol de Navidad en 3D con cuatro regalos"></canvas>
+  <header class="saludo"><h1 id="titulo" tabindex="-1"></h1><p id="mensaje"></p></header>
+  <section class="suelo">
+    <div id="regalos"></div>
+    <p id="pista">Gira el árbol y toca un regalo.</p>
+    <button id="sonido" type="button">Silenciar</button><button id="salir">Volver a la entrada</button>
+  </section>
+</main>
+
+<dialog id="caja" aria-labelledby="cajaTitulo"><h2 id="cajaTitulo"></h2><div id="cajaCuerpo"></div><div class="acc" id="acciones"></div></dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
