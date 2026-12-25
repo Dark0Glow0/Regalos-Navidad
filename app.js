@@ -12,10 +12,10 @@ const personas = {
     colores: {cielo:'#5b1224',cielo2:'#a83442',nieve:'#fff3ea',sombra:'#edcfc6',a:'#ffd166',b:'#ff8a75',c:'#9be8d3'},
     arbol:'#1c7a54', esferas:['#f2b84b','#fff0dc','#e8505b'], luces:['#ffd98a','#ff9d7a','#fff4dc','#9be8d3'], cajas:[['#d8404b','#ffe1a3'],['#f4e3cd','#b3243a'],['#e3a535','#8c2030'],['#2a8a66','#ffe9c9']],
     regalos: [
-      {foto:'fotos/mama/1.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Tu huasito, 2011', carta:'Mamá:\n\nMira a este huasito. Han pasado quince años y todavía me siento igual de seguro cuando estoy a tu lado.\n\nGracias por cuidarme siempre.'},
-      {foto:'fotos/mama/2.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Los tres juntos, 2011', carta:'Aquí estamos la Constanza, tú y yo.\n\nÉramos chicos y siempre te teníamos al lado. Así te siento hasta hoy, mamá: cerquita de nosotros.'},
-      {foto:'fotos/mama/3.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Tú y mi papá', carta:'Esta me saca una sonrisa: tú, apoyada en mi papá.\n\nGracias a los dos por la familia que tenemos.'},
-      {foto:'fotos/mama/4.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Los cuatro en la playa', carta:'Y aquí los cuatro en la playa, con el mar atrás.\n\nMi mejor regalo es que sigamos juntos.\n\nFeliz Navidad, mamá. Te quiero mucho.'}
+      {foto:'fotos/mama/1.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Tu huasito, 2011', carta:'Querida mamá:\n\nGracias por todo lo que has hecho por mí, por siempre apoyarme en mis sueños y ayudarme en todo.\n\nAunque a veces sea un enojón, siempre te voy a amar.'},
+      {foto:'fotos/mama/2.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Los tres juntos, 2011', firma:'Benjamín', carta:'Gracias por darme una linda familia y por estar siempre para mí y para mi hermana. Por cuidarnos y dar todo de ti para sacarnos adelante, pagando mi universidad y todo eso.\n\nYo sé que a veces soy flojo, pero siempre he tratado de dar todo de mí, para demostrarte que si tú das todo, yo también puedo darlo todo.'},
+      {foto:'fotos/mama/3.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Tú y mi papá', firma:'Dark0Glow0', carta:'Gracias por estar siempre junto a mi papá y por darme la oportunidad de cumplir mi sueño: estudiar mi carrera, algo que casi nadie conoce.\n\nEsta carta no te la firma tu hijo, sino el developer y programador que soy hoy.\n\nEspero que cada día te sientas orgullosa de mis notas y de todo el esfuerzo que le pongo a la universidad, igual que cuando trabajaba y estudiaba a la vez.'},
+      {foto:'fotos/mama/4.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Los cuatro en la playa', firma:'Benjamín Bravo /dev', carta:'Para finalizar, te hablo como tu hijo, como el developer en que me he transformado y como el adulto que soy hoy.\n\nPorque tú me enseñaste a ser un adulto responsable, a saber llevar mis cargos y a darlo todo. Por más que haya gente que critique mi carrera, tú nunca lo has hecho y siempre me has apoyado.\n\nTe lo agradezco de corazón. Gracias por ser tú mi mamá.\n\nFeliz Navidad, mamá. Te amo.'}
     ]
   },
   reno: {
@@ -24,22 +24,23 @@ const personas = {
     colores: {cielo:'#0c2f3f',cielo2:'#1f6a78',nieve:'#f2fbfb',sombra:'#c3dfe2',a:'#ffc857',b:'#ff6f59',c:'#a5ecff'},
     arbol:'#e6eef0', esferas:['#d63a3a','#e0a63a','#2b7f95'], luces:['#ffcf70','#ff7d66','#ffffff','#8fe6ff'], cajas:[['#c9343c','#fff1d6'],['#1d5a70','#ffc857'],['#e0a63a','#0c2f3f'],['#f2f7f7','#d63a3a']],
     regalos: [
-      {foto:'fotos/papa/1.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Tú y yo', carta:'Papá:\n\nMira qué chico estaba. Yo con mochila y todo, y tú agachado a mi lado.\n\nGracias por acompañarme siempre, antes y ahora.'},
-      {foto:'fotos/papa/2.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'La familia completa', carta:'Aquí estamos los cuatro: tú con la Constanza en brazos, mi mamá y yo adelante.\n\nMe gusta esta foto porque salimos todos juntos.'},
-      {foto:'fotos/papa/3.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Tú y mi mamá', carta:'Y esta, con mi mamá, los dos bien pegaditos para la foto.\n\nGracias por todo lo que haces por nosotros.'},
-      {foto:'fotos/papa/4.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Abrazo de cuatro', carta:'Y esta, los cuatro abrazados en pleno paseo.\n\nGracias por tus abrazos y por estar siempre ahí.\n\nFeliz Navidad, papá. Te quiero mucho.'}
+      {foto:'fotos/papa/1.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Tú y yo', firma:'Benjamín', carta:'Querido papá:\n\nGracias por enseñarme a ser el hombre que soy hoy. Gracias por cuidarme y por todo lo que aprendí de ti desde chico, como la pasión por el fútbol y por ese equipo del que compartimos los colores.\n\nJunto a mi mamá me has enseñado lo que es ser responsable, y han creado esta linda familia.'},
+      {foto:'fotos/papa/2.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'La familia completa', firma:'Benjamín', carta:'Gracias por haberme criado junto a mi mamá y por formar esta linda familia. Por darlo todo siempre en el negocio, para que yo salga adelante en mi futuro.\n\nMe has apoyado en todo, incluso sabiendo lo difícil que es la carrera que elegí. Estuviste en toda mi etapa escolar y sigues estando ahora que soy un adulto joven.'},
+      {foto:'fotos/papa/3.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Tú y mi mamá', firma:'Dark0Glow0', carta:'Papá, esta carta te la escribo como developer.\n\nDetrás de cada proyecto que programo está lo que aprendí mirándote trabajar: darlo todo, aunque cueste.\n\nGracias por confiar en mí y en una carrera que casi nadie conoce. Espero que cada nota y cada proyecto que saco adelante te hagan sentir orgulloso, porque una parte de eso también es tuya.'},
+      {foto:'fotos/papa/4.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Abrazo de cuatro', firma:'Benjamín Bravo /dev', carta:'Gracias por todo lo que has dado por mí, por tu esfuerzo y tu sacrificio para que yo estudie y sea un adulto.\n\nA veces soy flojo y tengo la pieza desordenada, pero frente al computador lo doy todo, aunque ustedes no lo vean. Se me va el tiempo ahí para sacar mi futuro adelante y después darle todo a esta familia. Ojalá estén orgullosos.\n\nGracias por el cariño que siempre me has tenido y por el amor al equipo que nos une.\n\nFeliz Navidad, papá. Te amo.'}
     ]
   },
   campana: {
     titulo: 'Feliz Navidad, Constanza',
+    placa: 'mi hermana', // en la bola dice "Para ..."
     mensaje: 'Este árbol es tuyo. Abre los regalos de a uno, sin trampa.',
     colores: {cielo:'#4a1546',cielo2:'#b23f7c',nieve:'#fff1f7',sombra:'#eec6dc',a:'#ffe27a',b:'#ff9ac1',c:'#8ff0dc'},
     arbol:'#f07fae', esferas:['#ffe08a','#fff4fa','#58cfb8'], luces:['#ffe79a','#ffffff','#9ff5e2','#ffb3d6'], cajas:[['#ffd25e','#b23f7c'],['#8a3d9c','#ffd9ee'],['#4fc4ad','#fff4fa'],['#e2508f','#ffe79a']],
     regalos: [
-      {foto:'fotos/constanza/1.jpg', ancha:true, cancion:{nombre:'', audio:'', url:''}, pie:'En la hamaca', carta:'Constanza:\n\nMira qué seria saliste en la hamaca. Esta foto tenía que estar aquí, sí o sí.\n\nQué ganas de volver un ratito a ese día.'},
-      {foto:'fotos/constanza/2.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Un 18 de septiembre, 2012', carta:'Yo de huaso y tú con tu abrigo rosado, los dos bien pegados a mi mamá.\n\nQué buenos recuerdos, hermana.'},
-      {foto:'fotos/constanza/3.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Esa carita', carta:'¿Y esta carita? Ya se notaba que ibas a tener personalidad.\n\nGracias por las risas y por aguantarme.'},
-      {foto:'fotos/constanza/4.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Los de siempre, 2011', carta:'Aquí estamos los dos con mi mamá, rodeados de ovejas.\n\nPase lo que pase, cuentas conmigo.\n\nFeliz Navidad, hermana. Te quiero mucho.'}
+      {foto:'fotos/constanza/1.jpg', ancha:true, cancion:{nombre:'', audio:'', url:''}, pie:'Tú y la Martina', firma:'Benjamín', carta:'Querida Constanza:\n\nGracias por ser la persona que me entretuvo tanto tiempo y una amiga tan grande para mi corazón, además de la hermana que eres. Te quiero demasiado, desde el alma.\n\nPerdón por lo poco. Yo sé que tú me pudiste comprar algo y yo no, por ser un comprador compulsivo. Pero por lo menos te doy mi amor, demostrándotelo con lo que he estudiado y haciéndote algo bonito.'},
+      {foto:'fotos/constanza/2.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Un 18 de septiembre, 2012', firma:'Benjamín', carta:'Gracias por estar siempre a mi lado, apoyándome como hermana.\n\nYo sé que a veces nos molestamos, nos decimos tonteras y parece que nos odiamos, pero en el fondo no es así. Siempre nos vamos a apoyar el uno al otro.\n\nSiempre te voy a querer, te voy a amar y te voy a cuidar como nunca.'},
+      {foto:'fotos/constanza/3.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Esa carita', firma:'Dark0Glow0', carta:'Hermana, esta te la escribo como developer, como alguien que estudió algo complicado que casi nadie entiende.\n\nTal vez me digan que no hay campo, que en Chile no existe nada de esto y que de qué voy a vivir. Pero así también te demuestro que uno puede estudiar lo que ama.\n\nNo estudies algo por obligación, solo porque te dé plata. Estudia lo que amas y lo que sueñas.'},
+      {foto:'fotos/constanza/4.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Los de siempre, 2011', firma:'Benjamín Bravo /dev', carta:'Como ya te comenté, no estudies algo que no te apetezca. Se te vienen momentos difíciles: la universidad no es fácil. Yo siento que es más fácil que el colegio, pero nunca hay que confiarse.\n\nEn cada paso que des voy a estar ahí para ti, como el hermano mayor que soy.\n\nTe quiero, te aprecio y te adoro con el alma. Perdón por lo poco, y espero que lo disfrutes.\n\nFeliz Navidad, hermana. Te amo.'}
     ]
   },
   trineo: {
@@ -48,10 +49,10 @@ const personas = {
     colores: {cielo:'#0f3a2c',cielo2:'#2f7d58',nieve:'#fbf6e6',sombra:'#dcd9bd',a:'#ffd166',b:'#ff7d66',c:'#ffe9c2'},
     arbol:'#e2a52f', esferas:['#c4313a','#fff4dc','#1f7a5c'], luces:['#fff0c0','#ff8a70','#ffffff','#b6f0c8'], cajas:[['#c4313a','#fff1d6'],['#fff1d6','#1f7a5c'],['#1f7a5c','#ffd166'],['#8c2030','#ffd166']],
     regalos: [
-      {foto:'fotos/tata/1.jpg', ancha:true, cancion:{nombre:'', audio:'', url:''}, pie:'La familia reunida', carta:'Tata:\n\nMira cuánta gente junta, todos bien elegantes.\n\nGracias por esta familia tan grande y tan linda.'},
-      {foto:'fotos/tata/2.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Tú, mi abuelita y los mariachis', carta:'Aquí estás con mi abuelita, ella con sombrero y todo, y los mariachis al lado.\n\nQué lindo verlos así, celebrando juntos.'},
-      {foto:'fotos/tata/3.jpg', ancha:true, cancion:{nombre:'', audio:'', url:''}, pie:'Paseo familiar', carta:'Esta me encanta por la risa que tienes, en plena piscina.\n\nOjalá vengan muchos paseos más con toda la familia, tata.'},
-      {foto:'fotos/tata/4.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Con la Isidora y la Jose', carta:'Y esta con la Isidora y la Jose, los tres frente a la torta.\n\nGracias por el cariño que nos das a todos tus nietos.\n\nFeliz Navidad, tata. Te quiero mucho.'}
+      {foto:'fotos/tata/1.jpg', ancha:true, cancion:{nombre:'', audio:'', url:''}, pie:'La familia reunida', firma:'Benjamín', carta:'Querido tata:\n\nGracias por enseñarme y cuidarme siempre, junto a mi abuelita, desde que era chico. Gracias por estar para mí y darme mi lugar.\n\nTal vez ya no compartimos la misma pasión por el equipo, aunque en algún tiempo sí lo hicimos. Pero tú sabes que siempre te voy a querer y te voy a amar con todo mi corazón.'},
+      {foto:'fotos/tata/2.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Tú, mi abuelita y los mariachis', firma:'Benjamín', carta:'Gracias por enseñarme lo que es amar, junto a mi abuelita, por el tiempo que pasaron y el tiempo que están juntos.\n\nYo sé que a veces no paso mucho tiempo contigo, aunque vivamos en la misma casa. Pero siempre voy a estar para ti, para todo, como tú siempre has estado para mí.'},
+      {foto:'fotos/tata/3.jpg', ancha:true, cancion:{nombre:'', audio:'', url:''}, pie:'Paseo familiar', firma:'Dark0Glow0', carta:'Ahora te hablo como developer, como alguien que pasa encerrado en su pieza programando.\n\nSiempre es bueno salir y encontrar a alguien sentado en la mesa que me acompañe, aunque sea un rato.\n\nEsos son los momentos que más disfruto junto a ti, tata: tomarnos un té, comernos un plato de comida o cocinar juntos.'},
+      {foto:'fotos/tata/4.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Con la Isidora y la Jose', firma:'Benjamín Bravo /dev', carta:'Gracias por demostrarme lo que es formar una familia: estar siempre unidos, apoyarnos entre todos y mantenerse feliz frente a todo.\n\nFeliz Navidad, tata. Te amo.'}
     ]
   },
   galleta: {
@@ -79,6 +80,9 @@ const personas = {
     ]
   }
 };
+
+/* Firma de cada carta, en orden. Para una carta en particular, agrega firma:'...' en su regalo */
+const FIRMAS = ['Benjamín', 'Dark0Glow0', 'Benjamín Bravo /dev', 'Benjamín Bravo /dev'];
 
 const $ = id => document.getElementById(id);
 const limpia = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
@@ -180,15 +184,42 @@ $('salir').addEventListener('click', () => { calla(); cancelAnimationFrame(rompe
 
 /* ---------- Música ----------
    Villancicos tradicionales tocados como cajita musical: [nota midi, tiempos] */
-const FONDO = {bpm:92, n:[[67,1.5],[69,.5],[67,1],[64,3],[67,1.5],[69,.5],[67,1],[64,3],[74,2],[74,1],[71,3],[72,2],[72,1],[67,3],[69,2],[69,1],[72,1.5],[71,.5],[69,1],[67,1.5],[69,.5],[67,1],[64,3],[69,2],[69,1],[72,1.5],[71,.5],[69,1],[67,1.5],[69,.5],[67,1],[64,3],[74,2],[74,1],[77,1.5],[74,.5],[71,1],[72,3],[76,3],[72,1],[67,1],[64,1],[67,1.5],[65,.5],[62,1],[60,6]]};
+const FONDO = {audio:'musica/fondo.mp3', bpm:92, n:[[67,1.5],[69,.5],[67,1],[64,3],[67,1.5],[69,.5],[67,1],[64,3],[74,2],[74,1],[71,3],[72,2],[72,1],[67,3],[69,2],[69,1],[72,1.5],[71,.5],[69,1],[67,1.5],[69,.5],[67,1],[64,3],[69,2],[69,1],[72,1.5],[71,.5],[69,1],[67,1.5],[69,.5],[67,1],[64,3],[74,2],[74,1],[77,1.5],[74,.5],[71,1],[72,3],[76,3],[72,1],[67,1],[64,1],[67,1.5],[65,.5],[62,1],[60,6]]};
+// Una canción por foto (la 1.ª foto usa la 1.ª, y así). Si el mp3 no carga, suena la cajita con esas notas
 const CAJITAS = [
-  {nombre:'Jingle Bells', bpm:150, n:[[64,1],[64,1],[64,2],[64,1],[64,1],[64,2],[64,1],[67,1],[60,1.5],[62,.5],[64,4],[65,1],[65,1],[65,1.5],[65,.5],[65,1],[64,1],[64,1],[64,.5],[64,.5],[67,1],[67,1],[65,1],[62,1],[60,4]]},
-  {nombre:'We Wish You a Merry Christmas', bpm:138, n:[[67,1],[72,1],[72,.5],[74,.5],[72,.5],[71,.5],[69,1],[69,1],[69,1],[74,1],[74,.5],[76,.5],[74,.5],[72,.5],[71,1],[67,1],[67,1],[76,1],[76,.5],[77,.5],[76,.5],[74,.5],[72,1],[69,1],[67,.5],[67,.5],[69,1],[74,1],[71,1],[72,3]]},
-  {nombre:'Deck the Halls', bpm:132, n:[[79,1.5],[77,.5],[76,1],[74,1],[72,1],[74,1],[76,1],[72,1],[74,.5],[76,.5],[77,.5],[74,.5],[76,1.5],[74,.5],[72,1],[71,1],[72,2]]},
-  {nombre:'Joy to the World', bpm:138, n:[[72,2],[71,1.5],[69,.5],[67,3],[65,1],[64,2],[62,2],[60,3],[67,1],[69,3],[69,1],[71,3],[71,1],[72,4]]}];
+  {nombre:'Jingle Bells · Frank Sinatra', audio:'musica/1.mp3', bpm:150, n:[[64,1],[64,1],[64,2],[64,1],[64,1],[64,2],[64,1],[67,1],[60,1.5],[62,.5],[64,4],[65,1],[65,1],[65,1.5],[65,.5],[65,1],[64,1],[64,1],[64,.5],[64,.5],[67,1],[67,1],[65,1],[62,1],[60,4]]},
+  {nombre:'Santa Claus Is Coming to Town · Michael Bublé', audio:'musica/2.mp3', bpm:138, n:[[67,1],[72,1],[72,.5],[74,.5],[72,.5],[71,.5],[69,1],[69,1],[69,1],[74,1],[74,.5],[76,.5],[74,.5],[72,.5],[71,1],[67,1],[67,1],[76,1],[76,.5],[77,.5],[76,.5],[74,.5],[72,1],[69,1],[67,.5],[67,.5],[69,1],[74,1],[71,1],[72,3]]},
+  {nombre:'Here Comes Santa Claus · Elvis Presley', audio:'musica/3.mp3', bpm:132, n:[[79,1.5],[77,.5],[76,1],[74,1],[72,1],[74,1],[76,1],[72,1],[74,.5],[76,.5],[77,.5],[74,.5],[76,1.5],[74,.5],[72,1],[71,1],[72,2]]},
+  {nombre:'Let It Snow! · Frank Sinatra', audio:'musica/4.mp3', bpm:138, n:[[72,2],[71,1.5],[69,.5],[67,3],[65,1],[64,2],[62,2],[60,3],[67,1],[69,3],[69,1],[71,3],[71,1],[72,4]]}];
 let cerrada = false; // true mientras falte leer la carta
 let ac, salida, timer, pista = null, mudo = false;
-const audio = new Audio(); audio.loop = true;
+/* Dos reproductores: uno para el fondo y otro para la canción de la foto. Al cambiar,
+   uno baja mientras el otro sube, así nunca se corta de golpe. */
+const CRUCE = 1.6, VOL = .85, BAJO = .17; // segundos de cruce, volumen normal y volumen mientras se lee la carta
+const canal = tope => { const a = new Audio(); a.loop = true; a.preload = 'auto'; return {a, tope, v:0, meta:0, perilla:null}; };
+const cFondo = canal(.6), cFoto = canal(VOL);
+let paso = null, leyendo = false;
+function conecta() {
+  ac ??= new (window.AudioContext||window.webkitAudioContext)(); ac.resume();
+  if (!location.protocol.startsWith('http')) return; // abierta con doble clic, el navegador no deja conectar los mp3
+  for (const c of [cFondo,cFoto]) if (!c.perilla) { c.perilla = ac.createGain(); c.perilla.gain.value = 0; ac.createMediaElementSource(c.a).connect(c.perilla).connect(ac.destination); }
+}
+// mueve de a poco el volumen de los dos hacia su meta; el que llega a cero se pausa
+function mueve() {
+  clearInterval(paso); let antes = performance.now();
+  paso = setInterval(() => {
+    const ya = performance.now(), salto = Math.min(.3,(ya-antes)/1000)/CRUCE*VOL; antes = ya;
+    let quietos = true;
+    for (const c of [cFondo,cFoto]) {
+      const d = c.meta-c.v;
+      c.v = Math.abs(d) <= salto ? c.meta : c.v+Math.sign(d)*salto;
+      if (c.perilla) c.perilla.gain.value = c.v; else c.a.volume = c.v;
+      if (c.v !== c.meta) quietos = false;
+      if (c.v === 0 && c.meta === 0 && !c.a.paused) c.a.pause();
+    }
+    if (quietos) clearInterval(paso);
+  }, 40);
+}
 function nota(midi, t) {
   const f = 440*2**((midi+12-69)/12);
   for (const [m,v,d] of [[1,.16,1.7],[3.01,.035,.6],[.5,.05,1.4]]) {
@@ -197,13 +228,25 @@ function nota(midi, t) {
     o.connect(g).connect(salida); o.start(t); o.stop(t+d+.05);
   }
 }
-function calla() { clearInterval(timer); audio.pause(); if (salida) { salida.gain.setTargetAtTime(0,ac.currentTime,.08); salida = null; } }
+function calla(yaMismo) {
+  clearInterval(timer); cFondo.meta = cFoto.meta = 0;
+  if (yaMismo) { cFondo.v = cFoto.v = 0; cFondo.a.pause(); cFoto.a.pause(); }
+  mueve();
+  if (salida) { salida.gain.setTargetAtTime(0,ac.currentTime,.35); salida = null; }
+}
 function suena(p) {
   calla(); pista = p; if (mudo || !p) return;
-  if (p.audio) { if (audio.getAttribute('src') !== p.audio) audio.src = p.audio; audio.play().catch(() => {}); return; }
+  if (p.audio && !p.falla) {
+    try { conecta(); } catch (err) { console.warn('Sin perillas', err); }
+    const c = p === FONDO ? cFondo : cFoto;
+    if (c.a.getAttribute('src') !== p.audio) { c.a.src = p.audio; c.v = 0; }
+    c.a.onerror = () => { p.falla = true; if (pista === p && p.n) suena(p); };
+    c.a.play().catch(() => {});
+    c.meta = leyendo ? BAJO : c.tope; mueve(); return;
+  }
   try {
-    ac ??= new (window.AudioContext||window.webkitAudioContext)(); ac.resume();
-    salida = ac.createGain(); salida.gain.value = .8; salida.connect(ac.destination);
+    conecta();
+    salida = ac.createGain(); salida.gain.value = leyendo ? .16 : .8; salida.connect(ac.destination);
     const eco = ac.createDelay(), vuelta = ac.createGain(); eco.delayTime.value = .27; vuelta.gain.value = .26; salida.connect(eco).connect(vuelta).connect(ac.destination);
     let i = 0, t = ac.currentTime+.15;
     const llena = () => { if (t < ac.currentTime) t = ac.currentTime+.1; while (t < ac.currentTime+1.2) { const [m,d] = p.n[i]; nota(m,t); t += d*60/p.bpm; if (++i === p.n.length) { i = 0; t += 1.5; } } };
@@ -220,7 +263,7 @@ function ruidoPapel(t0, dura) {
 }
 function silencio(v) { mudo = v; $('sonido').textContent = v ? 'Activar música' : 'Silenciar'; v ? calla() : suena(pista); }
 $('sonido').addEventListener('click', () => { silencio(!mudo); sinVoz = mudo; });
-document.addEventListener('visibilitychange', () => { if (document.hidden) calla(); else if (!$('pagina').hidden) suena(pista); });
+document.addEventListener('visibilitychange', () => { if (document.hidden) calla(true); else if (!$('pagina').hidden) suena(pista); });
 $('caja').addEventListener('cancel', e => { if (cerrada) e.preventDefault(); });
 $('caja').addEventListener('close', () => { clearTimeout(escribiendo); escribiendo = null; cerrada = false; baja(false); if (pista !== FONDO) suena(FONDO); });
 
@@ -242,7 +285,11 @@ function habla(letra, sube) {
     const r = ac.createBufferSource(), h = ac.createBiquadFilter(), g = ac.createGain(); r.buffer = aire; h.type = 'highpass'; h.frequency.value = 3200; g.gain.value = .07; r.connect(h).connect(g).connect(ac.destination); r.start(t);
   }
 }
-const baja = si => { if (salida) salida.gain.setTargetAtTime(si?.16:.8, ac.currentTime, .25); audio.volume = si?.25:1; };
+const baja = si => {
+  leyendo = si; if (salida) salida.gain.setTargetAtTime(si?.16:.8, ac.currentTime, .25);
+  for (const c of [cFondo,cFoto]) if (c.meta > 0) c.meta = si ? BAJO : c.tope;
+  mueve();
+};
 /* Escribe el texto letra por letra; lo que falta ocupa su lugar pero no se ve, así nada salta */
 let escribiendo = null;
 function escribe(donde, texto, listo) {
@@ -376,7 +423,7 @@ function haceGlobo() {
   const fondo = malla(new T.SphereGeometry(RB-.03,64,24,0,Math.PI*2,Math.PI-Math.acos(CY/RB),Math.acos(CY/RB)), cuenco, 0,CY,0);
   const c = document.createElement('canvas'); c.width = 768; c.height = 192; const x = c.getContext('2d');
   x.fillStyle = '#f0c566'; x.beginPath(); x.moveTo(40,0); x.lineTo(728,0); x.lineTo(768,96); x.lineTo(728,192); x.lineTo(40,192); x.lineTo(0,96); x.fill();
-  const para = persona.titulo.split(', ')[1] || ''; x.fillStyle = '#4a1d10'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = '600 104px Fraunces, Georgia, serif'; x.fillText('Para '+para, 384, 102, 640);
+  const para = persona.placa || persona.titulo.split(', ')[1] || ''; x.fillStyle = '#4a1d10'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = '600 104px Fraunces, Georgia, serif'; x.fillText('Para '+para, 384, 102, 640);
   const tx = new T.CanvasTexture(c); tx.encoding = T.sRGBEncoding; tx.anisotropy = 4;
   const placa = new T.Mesh(new T.CylinderGeometry(2.76,2.94,.66,40,1,true,-.42,.84), new T.MeshBasicMaterial({map:tx,transparent:true,alphaTest:.5})); placa.position.y = -1.42;
   solidos = [fondo, giro3([[2.3,-.42],[2.52,-.5],[2.56,-.66],[2.5,-.8]],oro), giro3([[2.5,-.78],[2.66,-.95],[2.74,-1.2],[2.9,-1.75],[3.04,-1.9]],madera), giro3([[3.02,-1.88],[3.14,-1.96],[3.14,-2.14],[3.02,-2.2],[0,-2.2]],oro), placa];
@@ -650,14 +697,15 @@ function abreFoto(r, i) {
   if (r.foto) { f = new Image(); f.alt = r.pie; f.onerror = () => f.replaceWith(vacia); f.src = r.foto; }
   frente.prepend(f); frente.classList.toggle('ancha', !!r.ancha);
   frente.querySelector('.pie').textContent = r.pie;
-  dorso.inert = true; if (r.leida) dorso.textContent = r.carta;
+  const firma = () => { const f = document.createElement('div'); f.className = 'firma'; f.textContent = r.firma || FIRMAS[i%FIRMAS.length]; dorso.append(f); dorso.scrollTop = dorso.scrollHeight; };
+  dorso.inert = true; if (r.leida) { dorso.textContent = r.carta; firma(); }
   const salir = cerrar(); let leyendo = false;
   const gira = () => {
     if (leyendo) return;
     const v = carta.classList.toggle('vuelta'); dorso.inert = !v; frente.inert = v; b.textContent = v ? 'Ver la foto' : 'Leer la carta';
     if (!v || r.leida) return;
     leyendo = true; b.disabled = true; b.textContent = 'Leyendo la carta';
-    escribe(dorso, r.carta, () => { leyendo = false; r.leida = true; cerrada = false; b.disabled = false; b.textContent = 'Ver la foto'; salir.hidden = false; });
+    escribe(dorso, r.carta, () => { firma(); leyendo = false; r.leida = true; cerrada = false; b.disabled = false; b.textContent = 'Ver la foto'; salir.hidden = false; });
   };
   const b = boton('Leer la carta','',gira);
   cerrada = !r.leida; salir.hidden = cerrada;
@@ -668,7 +716,8 @@ function abreFoto(r, i) {
   const pausa = document.createElement('button'), pinta = () => { pausa.textContent = mudo ? 'Tocar' : 'Pausar'; tema.firstChild.classList.toggle('para', mudo); };
   pausa.type = 'button'; pausa.onclick = () => { silencio(!mudo); pinta(); }; tema.append(pausa); pinta();
   $('cajaCuerpo').append(tema);
-  suena(c.audio ? {audio:c.audio} : CAJITAS[i%CAJITAS.length]);
+  if (cFoto.a.src) cFoto.a.currentTime = 0; // cada foto parte su canción desde el principio
+  suena(c.audio ? {...CAJITAS[i%CAJITAS.length], audio:c.audio, falla:false} : CAJITAS[i%CAJITAS.length]); baja(false);
   $('acciones').replaceChildren(b, salir);
   $('caja').showModal();
 }
