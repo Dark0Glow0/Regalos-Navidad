@@ -61,22 +61,22 @@ const personas = {
     colores: {cielo:'#6a2413',cielo2:'#cf6a34',nieve:'#fff5ea',sombra:'#f0d2b8',a:'#ffd98a',b:'#ff9a7a',c:'#8fe8dc'},
     arbol:'#259c92', esferas:['#ff8160','#ffd06b','#fff4e6'], luces:['#ffe09a','#ffffff','#ffad8f','#a8fff2'], cajas:[['#e8563f','#ffe6b8'],['#fff0dc','#259c92'],['#f0b23e','#7a2a16'],['#1f7f86','#ffd98a']],
     regalos: [
-      {foto:'fotos/karen/1.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Mi cumpleaños, 2010', carta:'Nina:\n\nAquí estoy en mi cumpleaños, con torta y todo.\n\nGracias por estar conmigo en los días importantes, desde que era chico.'},
-      {foto:'fotos/karen/2.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'La Mayra, tú y yo, 2011', carta:'Tú, la Mayra y yo, con chaleco salvavidas y listos para el paseo.\n\nQué bonito tener estos recuerdos contigo.'},
-      {foto:'fotos/karen/3.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Tú y la Mayra chiquitita', carta:'Y mira a la Mayra, así de chiquitita en tus brazos.\n\nGracias por todo el cariño que nos das.'},
-      {foto:'fotos/karen/4.jpg', ancha:true, cancion:{nombre:'', audio:'', url:''}, pie:'Todos haciendo caras', carta:'Y esta no podía faltar: todos apretados para la foto y haciendo caras.\n\nOjalá esta Navidad nos pille igual de contentos.\n\nFeliz Navidad, Nina. Te quiero mucho.'}
+      {foto:'fotos/karen/1.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Mi cumpleaños, 2010', firma:'Benjamín', carta:'Querida Nina:\n\nGracias por ser siempre una segunda mamá para mí, por apoyarme en todo y estar conmigo cada vez que te he necesitado.\n\nGracias por cuidarme, por tratarme como uno más y por dejarme ser tu consentido más grande.'},
+      {foto:'fotos/karen/2.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'La Mayra, tú y yo, 2011', firma:'Benjamín', carta:'Gracias por acompañarme siempre y por darme esa alegría que me das. Por cuidarme como si fuera un hijo más y por tratarme de una forma tan especial, como a ninguno de mis primos.\n\nTe aprecio, te quiero demasiado y siempre te voy a amar con todo mi corazón.\n\nDe verdad te agradezco por apoyarme en todo y estar conmigo hasta el último momento, aunque todo sea complicado.'},
+      {foto:'fotos/karen/3.jpg', cancion:{nombre:'', audio:'', url:''}, pie:'Tú y la Mayra chiquitita', firma:'Dark0Glow0', carta:'Ahora te hablo como developer. Gracias por acompañarme desde el inicio de mi carrera, aunque no era conocida y sin entenderla del todo.\n\nTodos los días lo doy todo para que ustedes se sientan orgullosos, y para que sepan que en la familia hay alguien que lo dio todo por lo que amaba.\n\nTuve a muchas personas apoyándome, y tú fuiste una de las más cercanas.'},
+      {foto:'fotos/karen/4.jpg', ancha:true, cancion:{nombre:'', audio:'', url:''}, pie:'Todos haciendo caras', firma:'Benjamín Bravo /dev', carta:'Gracias por todo, Nina. Gracias por estar siempre a mi lado, por cuidarme, por quererme, por consentirme y por apoyarme hasta el final.\n\nNunca me van a bastar las palabras para agradecerte todo lo que has hecho por mí, desde que era bebé hasta ahora, que soy un adulto joven.\n\nFeliz Navidad, Nina. Te amo.'}
     ]
   },
   nieve: {
     titulo: 'Feliz Navidad, tía Romina',
-    mensaje: 'Este árbol es tuyo. Abajo te dejé cuatro regalos llenos de recuerdos.',
+    mensaje: 'Este árbol es suyo. Abajo le dejé cuatro regalos llenos de recuerdos.',
     colores: {cielo:'#1a2358',cielo2:'#5468b4',nieve:'#f4f6ff',sombra:'#cdd5ee',a:'#ffd98a',b:'#ff8f8f',c:'#b9e6ff'},
     arbol:'#d2404c', esferas:['#ffd06b','#fff6ea','#5b7fd6'], luces:['#ffe09a','#ffffff','#a9d8ff','#ffc0a8'], cajas:[['#3f5cb8','#ffe6b0'],['#fff3e0','#c8323f'],['#e9b044','#1a2358'],['#6ea9d8','#fff6ea']],
     regalos: [
-      {foto:'fotos/romina/1.jpg', ancha:true, cancion:{nombre:'', audio:'', url:''}, pie:'Un día de piscina', carta:'Tía Romina:\n\nMira qué sonrisas en esta foto, en plena piscina.\n\nGracias por contagiarnos siempre esa alegría.'},
-      {foto:'fotos/romina/2.jpg', ancha:true, cancion:{nombre:'', audio:'', url:''}, pie:'De paseo', carta:'Aquí, bien abrigados y con ese paisaje atrás.\n\nOjalá vengan muchos paseos más.'},
-      {foto:'fotos/romina/3.jpg', ancha:true, cancion:{nombre:'', audio:'', url:''}, pie:'Con torta y todo, 2012', carta:'Esta es del 2012, con torta y el horno de barro atrás.\n\nMe gustan estos recuerdos, porque estamos en familia y riéndonos.'},
-      {foto:'fotos/romina/4.jpg', ancha:true, cancion:{nombre:'', audio:'', url:''}, pie:'Todos juntos', carta:'Y esta, todos apretaditos y sonriendo.\n\nGracias por ser parte de mi familia, tía.\n\nFeliz Navidad. Te quiero mucho.'}
+      {foto:'fotos/romina/1.jpg', ancha:true, cancion:{nombre:'', audio:'', url:''}, pie:'Un día de piscina', firma:'Benjamín', carta:'Querida tía Romina:\n\nLe agradezco por haberme apoyado siempre, desde mis inicios, y por estar a mi lado en todo.\n\nHa sido un gran apoyo y una gran persona, que me ha ayudado muchísimo a ser el adulto que soy hoy.'},
+      {foto:'fotos/romina/2.jpg', ancha:true, cancion:{nombre:'', audio:'', url:''}, pie:'De paseo', firma:'Benjamín', carta:'Gracias por todos los momentos que hemos compartido juntos.\n\nGracias por haber estado siempre para mí, en todas las etapas que he pasado en mi vida y en todas las que siguen.'},
+      {foto:'fotos/romina/3.jpg', ancha:true, cancion:{nombre:'', audio:'', url:''}, pie:'Con torta y todo, 2012', firma:'Dark0Glow0', carta:'Como developer, le agradezco por acompañarme siempre en mi carrera y apoyarme en todo lo que ha sido la universidad.\n\nYo sé que fui muy problemático en el colegio y que no tenía buenas notas. Pero siento que usted ha visto mi esfuerzo y todo lo que le dedico a esto, porque me encanta.\n\nTambién lo hago para que mi hermana y las chiquillas vean que uno puede estudiar lo que ama y surgir con eso, aunque parezca que no hay campo laboral.'},
+      {foto:'fotos/romina/4.jpg', ancha:true, cancion:{nombre:'', audio:'', url:''}, pie:'Todos juntos', firma:'Benjamín Bravo /dev', carta:'Y por último, tía, agradecerle por todo. Gracias por dejarme estar siempre con la Isi, por más que a veces me moleste y sea bien hincha pelotas.\n\nGracias por la familia que ha construido, con los primos, los tíos y todos, y por lo servicial que siempre ha sido.\n\nFeliz Navidad, tía. La amo.'}
     ]
   }
 };
@@ -187,10 +187,10 @@ $('salir').addEventListener('click', () => { calla(); cancelAnimationFrame(rompe
 const FONDO = {audio:'musica/fondo.mp3', bpm:92, n:[[67,1.5],[69,.5],[67,1],[64,3],[67,1.5],[69,.5],[67,1],[64,3],[74,2],[74,1],[71,3],[72,2],[72,1],[67,3],[69,2],[69,1],[72,1.5],[71,.5],[69,1],[67,1.5],[69,.5],[67,1],[64,3],[69,2],[69,1],[72,1.5],[71,.5],[69,1],[67,1.5],[69,.5],[67,1],[64,3],[74,2],[74,1],[77,1.5],[74,.5],[71,1],[72,3],[76,3],[72,1],[67,1],[64,1],[67,1.5],[65,.5],[62,1],[60,6]]};
 // Una canción por foto (la 1.ª foto usa la 1.ª, y así). Si el mp3 no carga, suena la cajita con esas notas
 const CAJITAS = [
-  {nombre:'Jingle Bells · Frank Sinatra', audio:'musica/1.mp3', bpm:150, n:[[64,1],[64,1],[64,2],[64,1],[64,1],[64,2],[64,1],[67,1],[60,1.5],[62,.5],[64,4],[65,1],[65,1],[65,1.5],[65,.5],[65,1],[64,1],[64,1],[64,.5],[64,.5],[67,1],[67,1],[65,1],[62,1],[60,4]]},
-  {nombre:'Santa Claus Is Coming to Town · Michael Bublé', audio:'musica/2.mp3', bpm:138, n:[[67,1],[72,1],[72,.5],[74,.5],[72,.5],[71,.5],[69,1],[69,1],[69,1],[74,1],[74,.5],[76,.5],[74,.5],[72,.5],[71,1],[67,1],[67,1],[76,1],[76,.5],[77,.5],[76,.5],[74,.5],[72,1],[69,1],[67,.5],[67,.5],[69,1],[74,1],[71,1],[72,3]]},
-  {nombre:'Here Comes Santa Claus · Elvis Presley', audio:'musica/3.mp3', bpm:132, n:[[79,1.5],[77,.5],[76,1],[74,1],[72,1],[74,1],[76,1],[72,1],[74,.5],[76,.5],[77,.5],[74,.5],[76,1.5],[74,.5],[72,1],[71,1],[72,2]]},
-  {nombre:'Let It Snow! · Frank Sinatra', audio:'musica/4.mp3', bpm:138, n:[[72,2],[71,1.5],[69,.5],[67,3],[65,1],[64,2],[62,2],[60,3],[67,1],[69,3],[69,1],[71,3],[71,1],[72,4]]}];
+  {nombre:'Jingle Bells · Frank Sinatra', cajita:'Jingle Bells', audio:'musica/1.mp3', bpm:150, n:[[64,1],[64,1],[64,2],[64,1],[64,1],[64,2],[64,1],[67,1],[60,1.5],[62,.5],[64,4],[65,1],[65,1],[65,1.5],[65,.5],[65,1],[64,1],[64,1],[64,.5],[64,.5],[67,1],[67,1],[65,1],[62,1],[60,4]]},
+  {nombre:'Santa Claus Is Coming to Town · Michael Bublé', cajita:'We Wish You a Merry Christmas', audio:'musica/2.mp3', bpm:138, n:[[67,1],[72,1],[72,.5],[74,.5],[72,.5],[71,.5],[69,1],[69,1],[69,1],[74,1],[74,.5],[76,.5],[74,.5],[72,.5],[71,1],[67,1],[67,1],[76,1],[76,.5],[77,.5],[76,.5],[74,.5],[72,1],[69,1],[67,.5],[67,.5],[69,1],[74,1],[71,1],[72,3]]},
+  {nombre:'Here Comes Santa Claus · Elvis Presley', cajita:'Deck the Halls', audio:'musica/3.mp3', bpm:132, n:[[79,1.5],[77,.5],[76,1],[74,1],[72,1],[74,1],[76,1],[72,1],[74,.5],[76,.5],[77,.5],[74,.5],[76,1.5],[74,.5],[72,1],[71,1],[72,2]]},
+  {nombre:'Let It Snow! · Frank Sinatra', cajita:'Joy to the World', audio:'musica/4.mp3', bpm:138, n:[[72,2],[71,1.5],[69,.5],[67,3],[65,1],[64,2],[62,2],[60,3],[67,1],[69,3],[69,1],[71,3],[71,1],[72,4]]}];
 let cerrada = false; // true mientras falte leer la carta
 let ac, salida, timer, pista = null, mudo = false;
 /* Dos reproductores: uno para el fondo y otro para la canción de la foto. Al cambiar,
@@ -198,7 +198,7 @@ let ac, salida, timer, pista = null, mudo = false;
 const CRUCE = 1.6, VOL = .85, BAJO = .17; // segundos de cruce, volumen normal y volumen mientras se lee la carta
 const canal = tope => { const a = new Audio(); a.loop = true; a.preload = 'auto'; return {a, tope, v:0, meta:0, perilla:null}; };
 const cFondo = canal(.6), cFoto = canal(VOL);
-let paso = null, leyendo = false;
+let paso = null, leyendo = false, alFallar = null; // alFallar: corrige el nombre si suena la cajita
 function conecta() {
   ac ??= new (window.AudioContext||window.webkitAudioContext)(); ac.resume();
   if (!location.protocol.startsWith('http')) return; // abierta con doble clic, el navegador no deja conectar los mp3
@@ -240,7 +240,7 @@ function suena(p) {
     try { conecta(); } catch (err) { console.warn('Sin perillas', err); }
     const c = p === FONDO ? cFondo : cFoto;
     if (c.a.getAttribute('src') !== p.audio) { c.a.src = p.audio; c.v = 0; }
-    c.a.onerror = () => { p.falla = true; if (pista === p && p.n) suena(p); };
+    c.a.onerror = () => { p.falla = true; if (pista === p && p.n) suena(p); alFallar?.(); };
     c.a.play().catch(() => {});
     c.meta = leyendo ? BAJO : c.tope; mueve(); return;
   }
@@ -711,7 +711,7 @@ function abreFoto(r, i) {
   cerrada = !r.leida; salir.hidden = cerrada;
   carta.onclick = gira;
   const c = r.cancion || {}, tema = document.createElement('div'); tema.className = 'tema';
-  tema.innerHTML = DISCO+'<span></span>'; tema.querySelector('span').textContent = c.nombre || CAJITAS[i%CAJITAS.length].nombre;
+  tema.innerHTML = DISCO+'<span></span>'; const caj = CAJITAS[i%CAJITAS.length], rotulo = () => { tema.querySelector('span').textContent = !c.audio && caj.falla ? caj.cajita+' (cajita musical)' : c.nombre || caj.nombre; }; rotulo(); alFallar = rotulo;
   if (c.url) { const a = document.createElement('a'); a.href = c.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Spotify'; tema.append(a); }
   const pausa = document.createElement('button'), pinta = () => { pausa.textContent = mudo ? 'Tocar' : 'Pausar'; tema.firstChild.classList.toggle('para', mudo); };
   pausa.type = 'button'; pausa.onclick = () => { silencio(!mudo); pinta(); }; tema.append(pausa); pinta();
